@@ -94,7 +94,7 @@ only result code
 		  “note”:””
                 },{
 		  “buy_floor”:1,
-		 “note”:””
+		  “note”:””
                 },{
 		  “buy_floor”:1,
 		  “note”:””
@@ -113,7 +113,7 @@ only result code
 		  “note”:””
                 },{
 		  “buy_floor”:1,
-		 “note”:””
+		  “note”:””
                 },{
 		  “buy_floor”:1,
 		  “note”:””
@@ -136,7 +136,7 @@ only result code
 		  “note”:””
                 },{
 		  “buy_floor”:1,
-		 “note”:””
+		  “note”:””
                 },{
 		  “buy_floor”:1,
 		  “note”:””
@@ -163,7 +163,7 @@ only result code
 		  “note”:””
                 },{
 		  “buy_floor”:1,
-		 “note”:””
+		  “note”:””
                 },{
 		  “buy_floor”:1,
 		  “note”:””
