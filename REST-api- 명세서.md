@@ -19,7 +19,7 @@
 }
 ```
 
-### 회원 가입하기
+### 회원 가입하기 (최초 이용시) | 로그인 하기 (이후부터)
 > [POST] /api/users
 ```json
 // parameter
@@ -28,8 +28,14 @@
   “oauth_key”: “”
 }
 
-// return
+// 회원 가입하기 return 
 only result code [201 Created]
+
+// 로그인 하기 return
+{
+  "email":"",
+  "uuid":""
+}
 ```
 
 ### 회원 정보 업데이트
