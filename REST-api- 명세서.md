@@ -199,9 +199,8 @@ only result code
 ### 특정 층수 정보
 > [GET] /api/floor/{floor_level}
 ```json
-// return
+// return 수정 버전
 {
-  “floor”: 1,
   “population”: 12381,
   “last_notes”: [{
 		  “buy_floor”:1,
