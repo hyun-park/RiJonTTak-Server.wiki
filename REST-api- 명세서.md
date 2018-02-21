@@ -1,4 +1,4 @@
-# API 명세서 (ver 20180219)
+# API 명세서 (ver 20180221)
 
 
 ## User
@@ -201,6 +201,28 @@ only result code
 ```json
 // return 수정 버전
 {
+  “population”: 12381,
+  “last_notes”: [{
+		  “buy_floor”:1,
+		  “note”:””
+                },{
+		  “buy_floor”:1,
+		  “note”:””
+                },{
+		  “buy_floor”:1,
+		  “note”:””
+                },{
+		  “buy_floor”:1,
+		  “note”:””
+                },{
+		  “buy_floor”:1,
+		  “note”:””
+                }]
+}
+
+// return 수정 이전 버전
+{
+  "floor": 60,
   “population”: 12381,
   “last_notes”: [{
 		  “buy_floor”:1,
