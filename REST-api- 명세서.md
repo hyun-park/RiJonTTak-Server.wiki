@@ -8,14 +8,15 @@
 ```json
 // return [200 ok]
 {
-  “email”: “”,
-  “uuid”: “”,
-  “buy_floor”: 1,
-  “goal_floor”: 1,
-  “current_floor”: 1,
-  “started_at”: ”2018-02-18 19:44:30”,
-  “created_at”: ”2018-02-18 19:44:30”,
-  “updated_at”: ”2018-02-18 19:44:30”
+    "buy_floor": 30,
+    "goal_floor": 40,
+    "current_floor": 11,
+    "email": "real@gmail.com",
+    "fcm_key": "aj283ha71",
+    "oauth_key": "123123",
+    "created_at": "2018-02-22 00:58:41",
+    "started_at": "2018-02-22 00:58:41",
+    "updated_at": "2018-02-22 01:01:53"
 }
 ```
 
@@ -24,17 +25,18 @@
 ```json
 // parameter
 {
-  “email”:””,
-  “oauth_key”: “”
+    "email": "real2@gmail.com",
+    "oauth_key":"123123",
+    "fcm_key": "aj283ha71"
 }
 
 // 회원 가입하기 return 
 only result code [201 Created]
 
-// 로그인 하기 return
+// 로그인 하기 return [200 ok]
 {
-  "email":"",
-  "uuid":""
+    "email": "real2@gmail.com",
+    "uuid": "-L5tCoBeF-KgLD3ej6Kj"
 }
 ```
 
@@ -43,9 +45,9 @@ only result code [201 Created]
 ```json
 // parameter
 {
-  “buy_floor”: “”,
-  “goal_floor”: “”,
-  “current_floor”: “”
+	"buy_floor": "30",
+	"goal_floor":"40",
+	"current_floor":"11"
 }
 
 //return
@@ -59,8 +61,8 @@ only result code [204 No Content]
 ```json
 //return [200 ok]
 {
-  “time”: ”2018-02-18 19:44:30”,
-  “floor”: ”13”
+    "time": "2018-02-22 01:57:42",
+    "floor": 11
 }
 ```
 
@@ -68,87 +70,77 @@ only result code [204 No Content]
 	
 ### 글 입력 [URL 미정]
 > [POST] /api/notes  
-or  
-[POST] /api/floors/{floor_level}/notes
 ```json
 // parameter
 {
-  “uuid”: “”,
-  “note”: “”
+	"msg":"awesome!...",
+	"user": {
+		"uuid":"-L5t4dWM7K79NTk-2gV0",
+		"buy_floor":30,
+		"current_floor":11
+	}
 }
 
 // return
-only result code
+only result code [201 Created]
 ```
 
 ## Floor
 ### 모든 층수 정보
 > [GET] /api/floors
 ```json
+// return [200 OK]
+[
+    {
+        "floor": 60,
+        "last_notes": [
+            {
+                "buy_floor": 30,
+                "msg": "hi"
+            },
+            {
+                "buy_floor": 30,
+                "msg": "plz..."
+            },
+            {
+                "buy_floor": 30,
+                "msg": "plz..."
+            },
+            {
+                "buy_floor": 30,
+                "msg": "awesome!..."
+            },
+            {
+                "buy_floor": 30,
+                "msg": "awesome!..."
+            }
+        ],
+        "population": 0
+    },
+    {
+        "floor": 59,
+        "last_notes": [
+            {
+                "buy_floor": 25,
+                "msg": "가즈아"
+            }
+        ],
+        "population": 0
+    },
 
-// return 수정 이전 버전
-[{
-  “floor”: 60,
-  “population”: 123,
-  “last_notes”: [{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                }]
-  },{
-  “floor”: 59,
-  “population”: 121,
-  “last_notes”: [{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                }]
-  },
+    ...
 
-  ...
-
-  }, {
-  “floor”: 1,
-  “population”: 12381,
-  “last_notes”: [{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                }]
-  }]
+    {
+        "floor": 1,
+        "last_notes": [
+            {
+                "buy_floor": 25,
+                "msg": "가즈아"
+            }
+        ],
+        "population": 0
+    }
+]
 ```
 
 
@@ -156,23 +148,29 @@ only result code
 > [GET] /api/floor/{floor_level}
 ```json
 {
-  "floor": 60,
-  “population”: 12381,
-  “last_notes”: [{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                }]
+    "floor": 60,
+    "last_notes": [
+        {
+            "buy_floor": 30,
+            "msg": "hi"
+        },
+        {
+            "buy_floor": 30,
+            "msg": "plz..."
+        },
+        {
+            "buy_floor": 30,
+            "msg": "plz..."
+        },
+        {
+            "buy_floor": 30,
+            "msg": "awesome!..."
+        },
+        {
+            "buy_floor": 30,
+            "msg": "awesome!..."
+        }
+    ],
+    "population": 0
 }
 ```
