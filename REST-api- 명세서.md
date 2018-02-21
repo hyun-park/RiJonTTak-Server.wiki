@@ -82,53 +82,9 @@ only result code
 ```
 
 ## Floor
-### 모든 층수 정보 (ver 20180221 return형태 수정)
+### 모든 층수 정보
 > [GET] /api/floors
 ```json
-// return 수정 버전
-{
-  "level60": {
-    "population": 123,
-    "last_notes": [{
-		    “buy_floor”:1,
-		    “note”:””
-                  },{
-		    “buy_floor”:1,
-		    “note”:””
-                  },{
-		    “buy_floor”:1,
-	  	    “note”:””
-                  },{
-	  	    “buy_floor”:1,
-	  	    “note”:””
-                  },{
-	  	    “buy_floor”:1,
-	  	    “note”:””
-                  }]
-  },
-  ...
-   
-  "level01": {
-    "population": 123,
-    "last_notes": [{
-		    “buy_floor”:1,
-		    “note”:””
-                  },{
-		    “buy_floor”:1,
-		    “note”:””
-                  },{
-		    “buy_floor”:1,
-	  	    “note”:””
-                  },{
-	  	    “buy_floor”:1,
-	  	    “note”:””
-                  },{
-	  	    “buy_floor”:1,
-	  	    “note”:””
-                  }]
-}
-
-
 
 // return 수정 이전 버전
 [{
@@ -199,28 +155,6 @@ only result code
 ### 특정 층수 정보
 > [GET] /api/floor/{floor_level}
 ```json
-// return 수정 버전
-{
-  “population”: 12381,
-  “last_notes”: [{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                },{
-		  “buy_floor”:1,
-		  “note”:””
-                }]
-}
-
-// return 수정 이전 버전
 {
   "floor": 60,
   “population”: 12381,
