@@ -61,7 +61,7 @@ only result code [204 No Content]
 ```json
 //return [200 ok]
 {
-    "updatedAt": "2018-02-22 01:57:42",
+    "time": "2018-02-22 01:57:42",
     "floor": 11
 }
 ```
