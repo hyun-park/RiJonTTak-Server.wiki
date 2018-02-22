@@ -91,7 +91,7 @@ only result code [201 Created]
 ## Floor
 ### 모든 층수 정보
 
-10초 캐싱 설정되어 있음
+5초 캐싱 설정되어 있음
 
 > [GET] /api/floors
 ```json
@@ -152,7 +152,7 @@ only result code [201 Created]
 
 ### 특정 층수 정보
 
-10초 캐싱 설정되어 있음
+5초 캐싱 설정되어 있음
 
 > [GET] /api/floor/{floorLevel} (ex. /api/floor/1 ~ 60)
 ```json
