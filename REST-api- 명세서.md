@@ -8,15 +8,15 @@
 ```json
 // return [200 ok]
 {
-    "buy_floor": 30,
-    "goal_floor": 40,
-    "current_floor": 11,
+    "buyFloor": 30,
+    "goalFloor": 40,
+    "currentFloor": 11,
     "email": "real@gmail.com",
-    "fcm_key": "aj283ha71",
-    "oauth_key": "123123",
-    "created_at": "2018-02-22 00:58:41",
-    "started_at": "2018-02-22 00:58:41",
-    "updated_at": "2018-02-22 01:01:53"
+    "fcmKey": "aj283ha71",
+    "oauthKey": "123123",
+    "createdAt": "2018-02-22 00:58:41",
+    "startedAt": "2018-02-22 00:58:41",
+    "updatedAt": "2018-02-22 01:01:53"
 }
 ```
 
@@ -26,8 +26,8 @@
 // parameter
 {
     "email": "real2@gmail.com",
-    "oauth_key":"123123",
-    "fcm_key": "aj283ha71"
+    "oauthKey":"123123",
+    "fcmKey": "aj283ha71"
 }
 
 // 회원 가입하기 return 
@@ -45,9 +45,9 @@ only result code [201 Created]
 ```json
 // parameter
 {
-	"buy_floor": "30",
-	"goal_floor":"40",
-	"current_floor":"11"
+	"buyFloor": "30",
+	"goalFloor":"40",
+	"currentFloor":"11"
 }
 
 //return
@@ -61,7 +61,7 @@ only result code [204 No Content]
 ```json
 //return [200 ok]
 {
-    "time": "2018-02-22 01:57:42",
+    "updatedAt": "2018-02-22 01:57:42",
     "floor": 11
 }
 ```
@@ -76,8 +76,8 @@ only result code [204 No Content]
 	"msg":"awesome!...",
 	"user": {
 		"uuid":"-L5t4dWM7K79NTk-2gV0",
-		"buy_floor":30,
-		"current_floor":11
+		"buyFloor":30,
+		"currentFloor":11
 	}
 }
 
@@ -93,25 +93,25 @@ only result code [201 Created]
 [
     {
         "floor": 60,
-        "last_notes": [
+        "lastNotes": [
             {
-                "buy_floor": 30,
+                "buyFloor": 30,
                 "msg": "hi"
             },
             {
-                "buy_floor": 30,
+                "buyFloor": 30,
                 "msg": "plz..."
             },
             {
-                "buy_floor": 30,
+                "buyFloor": 30,
                 "msg": "plz..."
             },
             {
-                "buy_floor": 30,
+                "buyFloor": 30,
                 "msg": "awesome!..."
             },
             {
-                "buy_floor": 30,
+                "buyFloor": 30,
                 "msg": "awesome!..."
             }
         ],
@@ -119,9 +119,9 @@ only result code [201 Created]
     },
     {
         "floor": 59,
-        "last_notes": [
+        "lastNotes": [
             {
-                "buy_floor": 25,
+                "buyFloor": 25,
                 "msg": "가즈아"
             }
         ],
@@ -132,9 +132,9 @@ only result code [201 Created]
 
     {
         "floor": 1,
-        "last_notes": [
+        "lastNotes": [
             {
-                "buy_floor": 25,
+                "buyFloor": 25,
                 "msg": "가즈아"
             }
         ],
@@ -145,29 +145,29 @@ only result code [201 Created]
 
 
 ### 특정 층수 정보
-> [GET] /api/floor/{floor_level}
+> [GET] /api/floor/{floorLevel} (ex. /api/floor/1 ~ 60)
 ```json
 {
     "floor": 60,
-    "last_notes": [
+    "lastNotes": [
         {
-            "buy_floor": 30,
+            "buyFloor": 30,
             "msg": "hi"
         },
         {
-            "buy_floor": 30,
+            "buyFloor": 30,
             "msg": "plz..."
         },
         {
-            "buy_floor": 30,
+            "buyFloor": 30,
             "msg": "plz..."
         },
         {
-            "buy_floor": 30,
+            "buyFloor": 30,
             "msg": "awesome!..."
         },
         {
-            "buy_floor": 30,
+            "buyFloor": 30,
             "msg": "awesome!..."
         }
     ],
