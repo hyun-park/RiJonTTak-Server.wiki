@@ -57,6 +57,9 @@ only result code [204 No Content]
 ## Currency
 	
 ### 실시간 시세 정보
+
+10초 캐싱 설정되어 있음
+
 > [GET] /api/currency
 ```json
 //return [200 ok]
@@ -87,6 +90,9 @@ only result code [201 Created]
 
 ## Floor
 ### 모든 층수 정보
+
+10초 캐싱 설정되어 있음
+
 > [GET] /api/floors
 ```json
 // return [200 OK]
@@ -145,6 +151,9 @@ only result code [201 Created]
 
 
 ### 특정 층수 정보
+
+10초 캐싱 설정되어 있음
+
 > [GET] /api/floor/{floorLevel} (ex. /api/floor/1 ~ 60)
 ```json
 {
