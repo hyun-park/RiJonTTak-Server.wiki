@@ -104,7 +104,7 @@
 | key      | value           |
 |----------|-----------------|
 | msg      | 떡상각이다         |
-| user_uuid| -L5t4dWM7K79NTk-2gV0 |
+| userUuid| -L5t4dWM7K79NTk-2gV0 |
 
 **Return**
 ```json
