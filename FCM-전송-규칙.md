@@ -7,9 +7,9 @@
 **Topic**
 
 ```
-level{currentFloor}
+my_level_{currentFloor}
 
-// 예) level1, level8, level10, level25 
+// 예) my_level_1, my_level_8, my_level_10, my_level_25 
 ```
 
 **Push Message**
@@ -29,9 +29,9 @@ level{currentFloor}
 **Topic**
 
 ```
-level{currentFloor}
+visiting_level_{currentFloor}
 
-// 예) level1, level8, level10, level25 
+// 예) visiting_level_1, visiting_level_8, visiting_level_10, visiting_level_25 
 ```
 
 **Push Message**
@@ -42,4 +42,3 @@ level{currentFloor}
     "floor": 11
 }
 ```
-
