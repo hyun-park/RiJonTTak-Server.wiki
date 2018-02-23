@@ -1,4 +1,4 @@
-# API 명세서 (ver 20180222)
+# API 명세서 (ver 20180223)
 
 
 ## User
@@ -47,7 +47,8 @@ only result code [201 Created]
 {
 	"buyFloor": "30",
 	"goalFloor":"40",
-	"currentFloor":"11"
+	"currentFloor":"11",
+        "fcmKey": "ane8913in"
 }
 
 //return
