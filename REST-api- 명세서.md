@@ -99,7 +99,7 @@
 
 ## Note
 	
-### 글 입력 [URL 미정]
+### 글 입력
 > [POST] /api/notes  
 
 **Parameter**
