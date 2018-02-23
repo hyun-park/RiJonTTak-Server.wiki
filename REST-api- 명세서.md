@@ -49,11 +49,11 @@
 }
 ```
 
-### 회원 정보 업데이트
+### 회원 정보 업데이트 | 회원 정보 리셋 (다시하기)
 > [PUT] /api/user/{uuid}
 
 
-**Parameter**
+**회원 정보 업데이트시 Parameter**
 
 | key      | value           |
 |----------|-----------------|
@@ -63,6 +63,11 @@
 | fcmKey | ane8913in         |
 
 안보낼 애들은 key값은 존재하되, value를 빈 값("", empty string)으로 보내면 됨
+
+**회원 정보 리셋시 Parameter**
+```
+Empty
+```
 
 **Return**
 ```json
