@@ -22,13 +22,17 @@
 
 ### 회원 가입하기 (최초 이용시) | 로그인 하기 (이후부터)
 > [POST] /api/users
-```json
-// parameter
-{
-    "email": "real2@gmail.com",
-    "oauthKey":"123123"
-}
 
+
+**Parameter**
+
+| key      | value           |
+|----------|-----------------|
+| email    | real2@gmail.com |
+| oauthKey | 123123          |
+
+**Return**
+```json
 // 회원 가입하기 return [201 Created] | 로그인 하기 return [200 ok]
 {
     "email": "201802130@gmail.com",
@@ -42,15 +46,19 @@
 
 ### 회원 정보 업데이트
 > [PUT] /api/user/{uuid}
-```json
-// parameter
-{
-	"buyFloor": "30",
-	"goalFloor":"40",
-	"currentFloor":"11",
-        "fcmKey": "ane8913in"
-}
 
+
+**Parameter**
+
+| key      | value           |
+|----------|-----------------|
+| buyFloor | 30           |
+| goalFloor | 40             |
+| currentFloor | 11          |
+| fcmKey | ane8913in         |
+
+**Return**
+```json
 //return
 only result code [204 No Content]
 ```
