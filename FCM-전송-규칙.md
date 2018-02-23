@@ -39,7 +39,8 @@ visiting_level_{currentFloor}
 ```
 {
     "type": "note-added",
-    "floor": 11,
+    "currentFloor": 11,
+    "buyFloor": 15,
     "note": "쩔었다...."
 }
 ```
