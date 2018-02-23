@@ -26,17 +26,17 @@
 // parameter
 {
     "email": "real2@gmail.com",
-    "oauthKey":"123123",
-    "fcmKey": "aj283ha71"
+    "oauthKey":"123123"
 }
 
-// 회원 가입하기 return 
-only result code [201 Created]
-
-// 로그인 하기 return [200 ok]
+// 회원 가입하기 return [201 Created] | 로그인 하기 return [200 ok]
 {
-    "email": "real2@gmail.com",
-    "uuid": "-L5tCoBeF-KgLD3ej6Kj"
+    "email": "201802130@gmail.com",
+    "oauthKey": "12n12191",
+    "uuid": "-L6-eWcIq6lo3YYBTpxs",
+    "createdAt": "2018-02-23 12:17:08",
+    "startedAt": "2018-02-23 12:17:08",
+    "updatedAt": "2018-02-23 12:17:08"
 }
 ```
 
