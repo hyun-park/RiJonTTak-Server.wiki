@@ -17,8 +17,8 @@ my_level_{currentFloor}
 ```
 {
     "type": "floor-update",
-    "lastFloor": 1,
-    "updatedFloor": 2
+    "lastFloor": "1",
+    "updatedFloor": "2"
 }
 ```
 
@@ -39,8 +39,8 @@ visiting_level_{currentFloor}
 ```
 {
     "type": "note-added",
-    "currentFloor": 11,
-    "buyFloor": 15,
+    "currentFloor": "11",
+    "buyFloor": "15",
     "note": "쩔었다...."
 }
 ```
