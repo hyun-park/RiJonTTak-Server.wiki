@@ -38,8 +38,8 @@ level{currentFloor}
 
 ```
 {
-    type: "note-added",
-    floor: 11
+    "type": "note-added",
+    "floor": 11
 }
 ```
 
