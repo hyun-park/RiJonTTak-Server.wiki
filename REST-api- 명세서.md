@@ -52,10 +52,12 @@
 
 | key      | value           |
 |----------|-----------------|
-| buyFloor | 30           |
+| buyFloor | 30              |
 | goalFloor | 40             |
 | currentFloor | 11          |
 | fcmKey | ane8913in         |
+
+안보낼 애들은 key값은 존재하되, value를 빈 값("", empty string)으로 보내면 됨
 
 **Return**
 ```json
