@@ -94,18 +94,18 @@
 	
 ### 글 입력 [URL 미정]
 > [POST] /api/notes  
-```json
-// parameter
-{
-	"msg":"awesome!...",
-	"user": {
-		"uuid":"-L5t4dWM7K79NTk-2gV0",
-		"buyFloor":30,
-		"currentFloor":11
-	}
-}
 
-// return
+**Parameter**
+
+| key      | value           |
+|----------|-----------------|
+| msg      | 떡상각이다         |
+| user_uuid| -L5t4dWM7K79NTk-2gV0 |
+| buyFloor | 30          |
+| currentFloor | 11         |
+
+**Return**
+```json
 only result code [201 Created]
 ```
 
