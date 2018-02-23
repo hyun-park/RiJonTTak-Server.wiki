@@ -32,6 +32,8 @@
 |----------|-----------------|
 | email    | real2@gmail.com |
 | oauthKey | 123123          |
+| fcmKey   | 123123          |
+
 
 **Return**
 ```json
@@ -39,6 +41,7 @@
 {
     "email": "201802130@gmail.com",
     "oauthKey": "12n12191",
+    "fcmKey": "12n12191",
     "uuid": "-L6-eWcIq6lo3YYBTpxs",
     "createdAt": "2018-02-23 12:17:08",
     "startedAt": "2018-02-23 12:17:08",
