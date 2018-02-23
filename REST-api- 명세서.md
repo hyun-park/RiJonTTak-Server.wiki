@@ -105,12 +105,17 @@
 |----------|-----------------|
 | msg      | 떡상각이다         |
 | user_uuid| -L5t4dWM7K79NTk-2gV0 |
-| buyFloor | 30          |
-| currentFloor | 11         |
 
 **Return**
 ```json
-only result code [201 Created]
+//return [201 created]
+{
+    "message": "떡상각이다",
+    "userUuid": "-L5t4dWM7K79NTk-2gV0",
+    "buyFloor": 30,
+    "currentFloor": 11,
+    "createdAt": "2018-02-23 06:33:40"
+}
 ```
 
 ## Floor
