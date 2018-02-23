@@ -61,8 +61,18 @@
 
 **Return**
 ```json
-//return
-only result code [204 No Content]
+// 회원 정보 업데이트 return [200 ok]
+{
+    "buyFloor": 12,
+    "createdAt": "2018-02-23 06:33:40",
+    "email": "rockethyun@gmail.com",
+    "fcmKey": "only fmcm!!!",
+    "oauthKey": "12n8u912",
+    "startedAt": "2018-02-23 06:33:40",
+    "updatedAt": "2018-02-23 15:55:45",
+    "uuid": "-L60MVRgV3gc_Y-_QpST",
+    "currentFloor": 10
+}
 ```
 
 ## Currency
