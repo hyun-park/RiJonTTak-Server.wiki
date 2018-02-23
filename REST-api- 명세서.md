@@ -5,6 +5,8 @@
 
 ### 회원 정보 가져오기
 > [GET] /api/user/{uuid}  
+
+**Return**
 ```json
 // return [200 ok]
 {
@@ -82,6 +84,8 @@
 10초 캐싱 설정되어 있음
 
 > [GET] /api/currency
+
+**Return**
 ```json
 //return [200 ok]
 {
@@ -115,6 +119,8 @@ only result code [201 Created]
 5초 캐싱 설정되어 있음
 
 > [GET] /api/floors
+
+**Return**
 ```json
 // return [200 OK]
 [
@@ -176,6 +182,8 @@ only result code [201 Created]
 5초 캐싱 설정되어 있음
 
 > [GET] /api/floor/{floorLevel} (ex. /api/floor/1 ~ 60)
+
+**Return**
 ```json
 {
     "floor": 60,
